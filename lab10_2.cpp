@@ -2,6 +2,18 @@
 using namespace std;
 
 //Write the function printO() here
+int printO(int row, int cal){
+	if(row <=0 || cal <=0){
+		cout << "Invalid input";
+	}
+	for(int i =0 , j =0; i < row; i++){
+		for(j=0 ;j< cal; j++){
+			cout << "O";
+		}
+		cout << "\n";
+	}
+	return 0;
+}
 
 int main(){
 	
